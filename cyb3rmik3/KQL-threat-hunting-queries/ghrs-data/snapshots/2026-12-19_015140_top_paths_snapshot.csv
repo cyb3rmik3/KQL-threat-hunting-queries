@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/cyb3rmik3/KQL-threat-hunting-queries,157,112
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/01.ThreatHunting,34,32
+/cyb3rmik3/KQL-threat-hunting-queries/issues,17,7
+/cyb3rmik3/KQL-threat-hunting-queries/pulls,15,4
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/Sentinel,13,10
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main,12,8
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/01.ThreatHunting/CVE-2023-36884-url-marker.md,9,5
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/01.ThreatHunting/dns-requests-to-suspicious-tlds.md,8,7
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/03.SecOps,8,7
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/01.ThreatHunting/wscript-vbs-spawning-suspicious-processes.md,8,6
