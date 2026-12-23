@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/cyb3rmik3/KQL-threat-hunting-queries,146,105
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/01.ThreatHunting,28,26
+/cyb3rmik3/KQL-threat-hunting-queries/issues,16,8
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main,15,9
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/Sentinel,12,11
+/cyb3rmik3/KQL-threat-hunting-queries/pulls,12,4
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/01.ThreatHunting/dns-requests-to-suspicious-tlds.md,10,5
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/Defender For Endpoint,9,7
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/Defender For Endpoint/fetch-dynamic-and-manual-tags-for-active-devices.md,7,7
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/Defender for Office365,7,5
