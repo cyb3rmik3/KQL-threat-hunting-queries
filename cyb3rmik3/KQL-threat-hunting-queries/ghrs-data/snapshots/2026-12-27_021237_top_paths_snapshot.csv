@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/cyb3rmik3/KQL-threat-hunting-queries,126,92
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/01.ThreatHunting,31,25
+/cyb3rmik3/KQL-threat-hunting-queries/issues,16,8
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/Sentinel,12,11
+/cyb3rmik3/KQL-threat-hunting-queries/pulls,12,4
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/01.ThreatHunting/dns-requests-to-suspicious-tlds.md,10,5
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main,9,5
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/03.SecOps/get-to-know-your-misp-threat-intelligence-feed.md,8,8
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/README.md,8,5
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/01.ThreatHunting/powershell-base64-encoding.md,8,4
