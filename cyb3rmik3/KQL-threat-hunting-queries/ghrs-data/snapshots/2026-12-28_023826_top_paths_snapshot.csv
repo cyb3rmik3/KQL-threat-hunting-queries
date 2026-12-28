@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/cyb3rmik3/KQL-threat-hunting-queries,131,95
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/01.ThreatHunting,32,26
+/cyb3rmik3/KQL-threat-hunting-queries/issues,17,8
+/cyb3rmik3/KQL-threat-hunting-queries/pulls,14,4
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/Sentinel,9,9
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main,9,5
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/01.ThreatHunting/dns-requests-to-suspicious-tlds.md,9,4
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/01.ThreatHunting/CVE-2023-36884-dropped-file.md,8,8
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/03.SecOps/get-to-know-your-misp-threat-intelligence-feed.md,8,8
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/Defender For Endpoint,8,7
