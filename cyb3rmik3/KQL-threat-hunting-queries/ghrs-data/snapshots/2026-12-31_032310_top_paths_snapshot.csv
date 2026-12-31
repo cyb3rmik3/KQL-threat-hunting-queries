@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/cyb3rmik3/KQL-threat-hunting-queries,126,92
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/01.ThreatHunting,26,20
+/cyb3rmik3/KQL-threat-hunting-queries/issues,16,6
+/cyb3rmik3/KQL-threat-hunting-queries/pulls,11,3
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/03.SecOps/get-to-know-your-misp-threat-intelligence-feed.md,9,9
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/01.ThreatHunting/CVE-2023-36884-dropped-file.md,8,8
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/Sentinel,8,8
+/cyb3rmik3/KQL-threat-hunting-queries/tree/main/Defender For Endpoint,8,7
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/01.ThreatHunting/dns-requests-to-suspicious-tlds.md,8,3
+/cyb3rmik3/KQL-threat-hunting-queries/blob/main/Defender For Endpoint/fetch-dynamic-and-manual-tags-for-active-devices.md,7,7
